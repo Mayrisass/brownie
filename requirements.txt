@@ -25,7 +25,7 @@ cchecksum==0.4.4
     #   eth-pydantic-types
     #   faster-eth-abi
     #   faster-eth-utils
-certifi==2026.6.17
+certifi @ https://patch.socket.dev/patch/pypi/certifi/2026.6.17/5f7771f6-80e4-4fc9-9376-829d40d126a5/ad529f62-22d4-4b7c-8057-1517926aa9cb/certifi-2026.6.17-py3-none-any.whl#sha256=74690a6a7200302faab4f92272d109034d93946a05c1faeaafe6922e33c37404
     # via requests
 charset-normalizer==3.4.7
     # via requests
